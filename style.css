@@ -1,0 +1,195 @@
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  padding-top: 80px;
+}
+header {
+  position: fixed;
+  top: 0; left: 0; width: 100%;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  z-index: 1000;
+}
+.logo a {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2c3e50;
+  text-decoration: none;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul li {
+  margin-left: 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+/* CRITICAL TASK 2: Bold and underlined when hovered over */
+nav ul li a:hover {
+  font-weight: bold;
+  text-decoration: underline;
+  color: #007bff;
+}
+
+/* Layout Definitions */
+.section-container {
+  padding: 60px 50px;
+  max-width: 1100px;
+  margin: 0 auto 30px auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.section-container h2 {
+  margin-bottom: 25px;
+  color: #2c3e50;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+/* CRITICAL TASK 2: Styled Profile Section Name */
+.profile-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.profile-pic {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #007bff;
+}
+.profile-text h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Grids and Cards */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.card {
+  padding: 20px;
+  background: #fdfdfd;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.card h3 { margin-bottom: 10px; color: #34495e; }
+
+/* Skills Section Grid & Logos */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+.skill-item {
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+.skill-item i {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.text-html { color: #e34c26; }
+.text-css { color: #264de4; }
+.text-react { color: #61dbfb; }
+.text-node { color: #3c873a; }
+.text-db { color: #3178c6; }
+
+/* Recommendations & Form */
+.recommendations-container blockquote {
+  background: #f9f9f9;
+  border-left: 5px solid #007bff;
+  padding: 15px;
+  margin-bottom: 15px;
+  font-style: italic;
+  border-radius: 0 4px 4px 0;
+}
+.recommendations-container cite {
+  display: block;
+  font-style: normal;
+  font-weight: bold;
+  margin-top: 5px;
+  color: #555;
+}
+.form-container {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px dashed #cbd5e1;
+}
+.form-container h3 { margin-bottom: 15px; }
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+form button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+form button:hover { background: #0056b3; }
+
+/* Popup Element */
+.popup {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 2000;
+}
+.popup.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+.popup-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.popup-content i { font-size: 3rem; color: #28a745; margin-bottom: 15px; }
+.popup-content p { margin-bottom: 20px; font-size: 1.1rem; }
+.popup-content button {
+  background: #333; color: #fff; border: none; padding: 8px 20px; border-radius: 4px; cursor: pointer;
+}

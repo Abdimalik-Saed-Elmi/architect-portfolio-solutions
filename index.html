@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Abdimalik Said Elmi</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome u isticmaal khadka iyo astaamaha (logos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body id="top">
+
+  <!-- Header & Navigation (Task 1: Name, Navbar, & Home Icon) -->
+  <header>
+    <div class="logo">
+      <a href="#top" id="home-link"><i class="fas fa-home"></i> Abdimalik Said Elmi</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Project Details</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#recommendations">Recommendations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Me Section (Task 1: Personalized Profile & Task 2: Styled Profile) -->
+  <section id="about" class="section-container">
+    <div class="profile-wrapper">
+      <img src="Abdimalik.jpeg" alt="Abdimalik Said Elmi" class="profile-pic">
+      <div class="profile-text">
+        <h1>Abdimalik Said Elmi</h1>
+        <p>I am a passionate Full-Stack Web and Mobile App Developer. I specialize in building high-performance systems, ranging from advanced multi-warehouse inventory platforms to modern educational systems. I love turning complex logic into smooth, scalable software solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (Task 1: Three New Projects) -->
+  <section id="projects" class="section-container">
+    <h2>Project Details</h2>
+    <div class="grid-container">
+      <div class="card">
+        <h3>Zamzam SkyPOS</h3>
+        <p>An advanced manufacturing and multi-warehouse inventory management system handling raw materials, production tracking, and finished goods.</p>
+      </div>
+      <div class="card">
+        <h3>Somalidev Hub</h3>
+        <p>A community platform built using Next.js, Node.js, and Prisma to connect local developers and foster open-source collaboration.</p>
+      </div>
+      <div class="card">
+        <h3>Subscription Box Backend</h3>
+        <p>A high-performance billing scheduler engineered with Hono, Bun, Redis, and BullMQ for reliable event-driven automation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section (Task 1: 5 Skills with Logos) -->
+  <section id="skills" class="section-container">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <!-- Default 2 Skills -->
+      <div class="skill-item"><i class="fab fa-html5 text-html"></i><p>HTML5</p></div>
+      <div class="skill-item"><i class="fab fa-css3-alt text-css"></i><p>CSS3</p></div>
+      <!-- 3 New Skills -->
+      <div class="skill-item"><i class="fab fa-react text-react"></i><p>React & Next.js</p></div>
+      <div class="skill-item"><i class="fab fa-node-js text-node"></i><p>Node.js & Bun</p></div>
+      <div class="skill-item"><i class="fas fa-database text-db"></i><p>TypeScript & Prisma</p></div>
+    </div>
+  </section>
+
+  <!-- Recommendations Section (Task 1: Three Recommendations & Form) -->
+  <section id="recommendations" class="section-container">
+    <h2>Recommendations</h2>
+    <div id="recommendations-list" class="recommendations-container">
+      <blockquote>"An incredibly dedicated developer who tackles architectural challenges with precision." <cite>- Principal Engineer</cite></blockquote>
+      <blockquote>"Brought exceptional technical insight and a stellar work ethic to our development team." <cite>- Project Manager</cite></blockquote>
+      <blockquote>"Excellent problem solver who transformed our inventory logic into a highly scalable system." <cite>- Client</cite></blockquote>
+    </div>
+
+    <!-- Form to add new recommendation -->
+    <div class="form-container">
+      <h3>Leave a Recommendation</h3>
+      <form id="recommendation-form">
+        <input type="text" id="rec-name" placeholder="Your Name" required>
+        <textarea id="rec-message" placeholder="Your Recommendation Message" rows="4" required></textarea>
+        <button type="submit">Submit Recommendation</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Popup Message (Task 3: showPopup Functionality) -->
+  <div id="popup-message" class="popup">
+    <div class="popup-content">
+      <i class="fas fa-check-circle"></i>
+      <p>Thank you! Your recommendation has been submitted successfully.</p>
+      <button onclick="showPopup(false)">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
